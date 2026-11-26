@@ -41,7 +41,7 @@ not mix package managers for the same system package.
 
 ## Installation
 
-### Ubuntu, Debian, and Linux Mint — apt
+### Ubuntu, Debian, and Linux Mint apt
 
 Refresh the package list:
 
@@ -94,7 +94,7 @@ sudo apt upgrade
 `apt update` refreshes package lists. `apt upgrade` installs newer versions of
 installed packages. They are different commands.
 
-### Fedora — dnf
+### Fedora dnf
 
 Refresh metadata and check for updates:
 
@@ -128,7 +128,7 @@ Remove unused dependencies:
 sudo dnf autoremove
 ```
 
-### Arch Linux — pacman
+### Arch Linux pacman
 
 Update the package database and upgrade the system:
 
@@ -166,7 +166,7 @@ pacman -Q
 > [ArchWiki pacman page](https://wiki.archlinux.org/title/Pacman) before changing
 > repositories.
 
-### openSUSE — zypper
+### openSUSE zypper
 
 Refresh repositories:
 
