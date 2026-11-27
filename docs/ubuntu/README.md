@@ -1,6 +1,6 @@
 # Ubuntu
 
-Ubuntu — Beginner-friendly Linux desktop.
+Ubuntu Beginner-friendly Linux desktop.
 
 **Official website:** [ubuntu.com](https://ubuntu.com/) ·
 **Documentation:** [documentation.ubuntu.com](https://documentation.ubuntu.com/)
